@@ -271,6 +271,13 @@ Abre http://localhost:5000, utiliza el acceso simulado y registra:
 
 Pulsa **Guardar empresa**.
 
+<img width="1013" height="573" alt="image" src="https://github.com/user-attachments/assets/874f00bc-904f-488f-b2fe-200490a04bdd" />
+
+se ingresan los valores y se guarda la empresa
+
+<img width="1019" height="190" alt="image" src="https://github.com/user-attachments/assets/3b4a43e2-70b9-4b86-bdc7-26a4c8d7b9d6" />
+
+
 ### Paso 4.4. Registrar un material
 
 En Materiales registra:
@@ -285,6 +292,11 @@ En Materiales registra:
 
 Pulsa **Guardar publicación**.
 
+<img width="471" height="326" alt="image" src="https://github.com/user-attachments/assets/e62d7ee7-4e89-45cf-84b0-3461e7ce3de2" />
+
+se ingresan los valores de material y se guardan.
+
+
 ### Paso 4.5. Verificar la información en Oracle
 
 En Database Actions, ingresa con ECORED y ejecuta:
@@ -293,7 +305,10 @@ En Database Actions, ingresa con ECORED y ejecuta:
 SELECT * FROM empresas;
 SELECT * FROM materiales;
 ```
+<img width="479" height="133" alt="image" src="https://github.com/user-attachments/assets/11144988-274d-4657-8b5e-ff36e928bae2" />
+<img width="1008" height="394" alt="image" src="https://github.com/user-attachments/assets/317dc36f-f7a5-4850-ab1e-7ee89900bd56" />
 
+se verifican los datos guardados 
 Comprueba la relación entre ambas tablas:
 
 ```sql
@@ -301,6 +316,10 @@ SELECT e.nombre, m.tipo_material, m.cantidad, m.unidad
 FROM empresas e
 JOIN materiales m ON e.id_empresa = m.id_empresa;
 ```
+<img width="425" height="62" alt="image" src="https://github.com/user-attachments/assets/7ea11eb9-332a-442c-8b59-feb0da02a273" />
+<img width="963" height="334" alt="image" src="https://github.com/user-attachments/assets/1f972efe-dd87-4543-87fe-b22f6667f728" />
+
+se muestra la relacion entre las tablas.
 
 Detén el backend con `Ctrl+C`.
 
