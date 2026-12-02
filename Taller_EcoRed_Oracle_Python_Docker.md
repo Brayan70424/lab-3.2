@@ -247,7 +247,16 @@ Abre http://localhost:5000/api/estado. El resultado esperado es:
 {"esquema":"ECORED","estado":"ok"}
 ```
 
+<img width="958" height="199" alt="image" src="https://github.com/user-attachments/assets/afd54140-ac7c-4962-a43a-68428e12e3dd" />
+
+
+
 Si falla, verifica la IP autorizada, el estado Available, la cadena TLS y las credenciales.
+
+<img width="586" height="296" alt="image" src="https://github.com/user-attachments/assets/c8779d15-d02e-4a7b-b3b9-6d5ed50de1b5" />
+
+se cambia a mutual tls
+
 
 ### Paso 4.3. Registrar una empresa
 
