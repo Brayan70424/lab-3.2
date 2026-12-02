@@ -342,6 +342,10 @@ CMD ["python", "app.py"]
 
 `FROM` selecciona Python, `WORKDIR` establece la carpeta de trabajo, `COPY` copia archivos, `RUN` instala dependencias, `EXPOSE` documenta el puerto y `CMD` inicia el backend.
 
+<img width="666" height="244" alt="image" src="https://github.com/user-attachments/assets/49f08ea3-37e1-428c-82e6-5c59709350f9" />
+
+se crea el dockerfile
+
 ### Paso 5.2. Construir la imagen
 
 Abre Docker Desktop y ejecuta en la terminal:
@@ -350,14 +354,22 @@ Abre Docker Desktop y ejecuta en la terminal:
 docker build -t ecored-oracle:v1 .
 docker images
 ```
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/77954a7d-6022-4590-85d8-3eb01cc2a046" />
 
+se crea la imagen de ecored
 En **Images** comprueba que aparezca `ecored-oracle:v1`.
 
+<img width="764" height="189" alt="image" src="https://github.com/user-attachments/assets/e4fc017c-044e-4dc6-9da9-0e50840d0baf" />
+
+ya aparece la imagen en el docker
 ### Paso 5.3. Ejecutar el contenedor
 
 ```powershell
 docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env ecored-oracle:v1
 ```
+<img width="859" height="58" alt="image" src="https://github.com/user-attachments/assets/2a441e6a-60b3-406b-a938-fe3e3017727d" />
+
+se ejecuta el comando.
 
 `-p` conecta el puerto 8080 local con el 5000 del contenedor. `--env-file` proporciona las variables de conexión sin incorporarlas a la imagen. En Docker Desktop selecciona **Containers** y comprueba el estado del contenedor.
 
@@ -365,15 +377,25 @@ docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env eco
 
 Abre http://localhost:8080. Ingresa con el acceso simulado, comprueba los registros existentes y registra otra empresa y otro material. Verifica los nuevos datos en Oracle con las consultas del paso 4.5.
 
+<img width="1610" height="940" alt="image" src="https://github.com/user-attachments/assets/de12adb7-404d-419e-b61c-2105bb4570b3" />
+
+se ejecuta en el puerto 8080
 ### Paso 5.5. Comprobar la persistencia de los datos
 
 ```powershell
 docker stop ecored-container
 docker start ecored-container
 ```
+<img width="396" height="65" alt="image" src="https://github.com/user-attachments/assets/778a81b3-b318-4abb-ab7d-99a1f6ba1915" />
+<img width="1666" height="873" alt="image" src="https://github.com/user-attachments/assets/6e6ecc81-e74a-4309-abff-c12b0b0c8578" />
 
+se detuvo la imagen y no carga el aplicativo.
 Vuelve a abrir http://localhost:8080 y comprueba que los registros continúan disponibles.
 
+<img width="408" height="78" alt="image" src="https://github.com/user-attachments/assets/5e5b7daf-38b6-4aa5-8a18-3c4cf5e4e3a3" />
+<img width="1713" height="898" alt="image" src="https://github.com/user-attachments/assets/76760bfa-f8ab-4f7a-af5c-5c5fc824b168" />
+
+se vuelve a iniciar la imagen y carga el aplicativo
 ## Reto y entregable
 
 Graba un video de máximo cinco minutos mostrando las tablas, la prueba desde VS Code, el Dockerfile, la imagen y el contenedor en Docker Desktop, y el registro de una nueva empresa y un material con su verificación en Oracle. Explica por qué los registros permanecen al reiniciar el contenedor y cómo se relacionan las tablas. No muestres credenciales.
