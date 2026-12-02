@@ -230,6 +230,11 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
+
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/0320b73f-cd8f-40d4-a0a8-850630005f96" />
+
+se instalan las dependencias de python
+
 ### Paso 4.2. Ejecutar el backend
 
 ```powershell
